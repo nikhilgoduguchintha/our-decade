@@ -1,0 +1,93 @@
+.section {
+  background: var(--cream);
+  padding: 100px 40px;
+}
+
+.inner {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.label {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+.label::before, .label::after {
+  content: '';
+  height: 1px;
+  width: 32px;
+  background: rgba(201,169,110,0.4);
+}
+
+.sub {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  color: var(--muted);
+  font-size: 16px;
+  margin-bottom: 56px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  aspect-ratio: 1;
+  cursor: pointer;
+  position: relative;
+  perspective: 800px;
+}
+
+.front, .back {
+  position: absolute;
+  inset: 0;
+  border-radius: 8px;
+  backface-visibility: hidden;
+  transition: transform 0.6s cubic-bezier(0.4, 0.2, 0.2, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.front {
+  background: var(--warm);
+  border: 1px solid rgba(201,169,110,0.2);
+  transform: rotateY(0deg);
+}
+
+.back {
+  background: var(--deep);
+  transform: rotateY(180deg);
+}
+
+.open .front { transform: rotateY(-180deg); }
+.open .back { transform: rotateY(0deg); }
+
+.emoji {
+  font-size: 36px;
+}
+
+.back p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 15px;
+  color: rgba(250,246,240,0.8);
+  line-height: 1.65;
+  text-align: center;
+  font-style: italic;
+}
+
+@media (max-width: 600px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+}

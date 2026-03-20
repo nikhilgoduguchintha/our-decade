@@ -1,0 +1,78 @@
+.section {
+  background: var(--deep);
+  padding: 100px 40px;
+  position: relative;
+  overflow: hidden;
+}
+
+.section::before {
+  content: '"';
+  position: absolute;
+  top: -40px;
+  left: 40px;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 320px;
+  color: rgba(212,132,122,0.05);
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+}
+
+.inner {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.label {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--rose);
+  margin-bottom: 48px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.label::before, .label::after {
+  content: '';
+  height: 1px;
+  width: 32px;
+  background: rgba(212,132,122,0.3);
+}
+
+.letter {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.letter p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(17px, 2.2vw, 22px);
+  color: rgba(250,246,240,0.55);
+  line-height: 1.85;
+  font-weight: 300;
+}
+
+.highlight {
+  color: rgba(250,246,240,0.88) !important;
+  font-style: italic;
+  padding-left: 24px;
+  border-left: 2px solid var(--rose);
+}
+
+.signature {
+  margin-top: 16px;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(17px, 2vw, 21px);
+  color: rgba(250,246,240,0.4);
+  line-height: 1.8;
+  padding-top: 24px;
+  border-top: 1px solid rgba(212,132,122,0.15);
+}
+
+.signature em {
+  color: var(--rose);
+  font-style: italic;
+}

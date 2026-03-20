@@ -1,0 +1,55 @@
+.footer {
+  text-align: center;
+  padding: 80px 20px 60px;
+  background: var(--deep);
+  border-top: 1px solid rgba(212, 132, 122, 0.12);
+}
+
+.heart {
+  color: var(--rose);
+  font-size: 28px;
+  margin-bottom: 28px;
+  animation: pulse 2.5s ease infinite;
+}
+
+.quote {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(17px, 2.2vw, 24px);
+  font-style: italic;
+  color: rgba(250, 246, 240, 0.5);
+  line-height: 1.9;
+  max-width: 580px;
+  margin: 0 auto 32px;
+}
+
+.quote:last-of-type {
+  margin-bottom: 0;
+  color: rgba(250, 246, 240, 0.7);
+}
+
+.line {
+  width: 40px;
+  height: 1px;
+  background: rgba(212, 132, 122, 0.2);
+  margin: 36px auto;
+}
+
+.sub {
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: rgba(250, 246, 240, 0.15);
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 0.6;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+}

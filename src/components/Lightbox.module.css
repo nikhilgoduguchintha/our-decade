@@ -1,0 +1,114 @@
+.backdrop {
+  position: fixed; inset: 0;
+  background: rgba(26,20,16,0.96);
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 0.3s ease;
+  backdrop-filter: blur(12px);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  max-width: 90vw;
+  animation: scaleIn 0.3s ease;
+}
+
+.media {
+  max-width: 88vw;
+  max-height: 72vh;
+  border-radius: 4px;
+  object-fit: contain;
+  display: block;
+  box-shadow: 0 40px 80px rgba(0,0,0,0.5);
+}
+
+.caption {
+  text-align: center;
+  color: white;
+}
+.caption h4 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 300;
+  margin-bottom: 6px;
+}
+.caption p {
+  font-size: 12px;
+  opacity: 0.5;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.close {
+  position: fixed;
+  top: 24px; right: 28px;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 26px;
+  cursor: pointer;
+  opacity: 0.5;
+  transition: opacity 0.2s;
+  z-index: 10;
+  line-height: 1;
+}
+.close:hover { opacity: 1; }
+
+.nav {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: 1px solid rgba(255,255,255,0.2);
+  color: white;
+  width: 52px; height: 52px;
+  border-radius: 50%;
+  font-size: 24px;
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  transition: all 0.3s;
+  z-index: 10;
+}
+.nav:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.5); }
+.prev { left: 20px; }
+.next { right: 20px; }
+
+.counter {
+  position: fixed;
+  bottom: 28px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 11px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.35);
+}
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.note {
+  font-size: 14px;
+  color: rgba(255,255,255,0.55);
+  font-style: normal !important;
+  margin-top: 6px;
+  line-height: 1.6;
+  max-width: 480px;
+}
+
+.meta {
+  font-size: 11px;
+  opacity: 0.4;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-top: 10px !important;
+}
